@@ -46,4 +46,4 @@ Aplikasi end-to-end untuk otomatisasi *scrolling* YouTube Shorts berdasarkan *re
    ```bash
    cd python-service
    pip install -r requirements.txt
-   python main.py
+   python worker.py
